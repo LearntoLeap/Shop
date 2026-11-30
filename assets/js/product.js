@@ -144,7 +144,7 @@ function render(p, data) {
         ${p.shortDescription ? `<p class="text-slate-600 mb-4 whitespace-pre-line">${p.shortDescription}</p>` : ''}
 
         <div class="flex items-center gap-3 flex-wrap mb-1">${priceHtml}</div>
-        ${isContact ? '' : `<div class="text-xs text-slate-500 italic mb-5 pb-5 border-b border-slate-200">(Giá trên chưa bao gồm VAT)</div>`}
+        ${isContact ? '' : `<div class="text-xs text-slate-500 italic mb-5 pb-5 border-b border-slate-200">(Giá trên ${p.vatIncluded ? "đã" : "chưa"} bao gồm VAT)</div>`}
         ${isContact ? '<div class="mb-5 pb-5 border-b border-slate-200"></div>' : ''}
 
         <div class="space-y-2 mb-5 text-sm">
