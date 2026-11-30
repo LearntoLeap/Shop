@@ -44,7 +44,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "bo-thi-giac-may-tinh-giao-duc",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/bo-thi-giac-may-tinh-giao-duc-alphamini2.jpg"
+      ],
       "tags": [
         "TT86",
         "Bộ"
@@ -71,7 +73,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "bo-hoc-tap-lap-trinh-tich-hop-theo-chu-de-stem-tram-quan-trac",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/bo-hoc-tap-lap-trinh-tich-hop-theo-chu-de-stem-tram-quan-trac-smart-wesm25.jpg"
+      ],
       "tags": [
         "Bộ học tập IoT theo chủ đề STEM",
         "TT86",
@@ -99,7 +103,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "bo-hoc-tap-lap-trinh-tich-hop-theo-chu-de-stem-xu-ly-nuoc",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/bo-hoc-tap-lap-trinh-tich-hop-theo-chu-de-stem-xu-ly-nuoc-smart-clewa25.jpg"
+      ],
       "tags": [
         "Bộ học tập IoT theo chủ đề STEM",
         "TT86",
@@ -127,7 +133,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "bo-hoc-tap-lap-trinh-tich-hop-theo-chu-de-stem-nong-nghiep-thong-minh",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/bo-hoc-tap-lap-trinh-tich-hop-theo-chu-de-stem-nong-nghiep-thong-minh-smart-wari25.jpg"
+      ],
       "tags": [
         "Bộ học tập IoT theo chủ đề STEM",
         "TT86",
@@ -155,7 +163,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "bo-hoc-tap-iot-co-ban-ky-thuat-ket-noi-cam-bien-voi-nen-tang-dam-may",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/bo-hoc-tap-iot-co-ban-ky-thuat-ket-noi-cam-bien-voi-nen-tang-dam-may-smart-home25.jpg"
+      ],
       "tags": [
         "Bộ học tập IoT theo chủ đề STEM",
         "TT86",
@@ -183,7 +193,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "bo-robot-ky-thuat-va-co-cau-tu-dong",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/bo-robot-ky-thuat-va-co-cau-tu-dong-erem101.jpg"
+      ],
       "tags": [
         "Bộ thiết bị Robot giáo dục",
         "TT86",
@@ -211,7 +223,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "phu-kien-cho-sa-ban-thuc-hanh-bo-robot-giao-duc-lap-trinh-duoc-nang-cao-tich-hop-ai-cho-khoi-6-7",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/phu-kien-cho-sa-ban-thuc-hanh-bo-robot-giao-duc-lap-trinh-duoc-nang-cao-tich-hop-ai-cho-kh.jpg"
+      ],
       "tags": [
         "Bộ thiết bị Robot giáo dục",
         "TT86",
@@ -239,7 +253,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "sa-ban-thuc-hanh-bo-robot-giao-duc-lap-trinh-duoc-nang-cao-tich-hop-ai-cho-khoi-6-7",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/sa-ban-thuc-hanh-bo-robot-giao-duc-lap-trinh-duoc-nang-cao-tich-hop-ai-cho-khoi-6-7-ermp10.jpg"
+      ],
       "tags": [
         "Bộ thiết bị Robot giáo dục",
         "TT86",
@@ -267,7 +283,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "sa-ban-thuc-hanh-bo-robot-giao-duc-lap-trinh-duoc-nang-cao-tich-hop-ai-cho-khoi-8-9",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/sa-ban-thuc-hanh-bo-robot-giao-duc-lap-trinh-duoc-nang-cao-tich-hop-ai-cho-khoi-8-9-erxf70.jpg"
+      ],
       "tags": [
         "Bộ thiết bị Robot giáo dục",
         "TT86",
@@ -295,7 +313,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "tay-cam-dieu-khien-bluetooth-bo-robot-giao-duc-lap-trinh-duoc-nang-cao-tich-hop-ai",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/tay-cam-dieu-khien-bluetooth-bo-robot-giao-duc-lap-trinh-duoc-nang-cao-tich-hop-ai-ukbtc01.jpg"
+      ],
       "tags": [
         "Bộ thiết bị Robot giáo dục",
         "TT86",
@@ -323,7 +343,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "bo-robot-giao-duc-lap-trinh-duoc-nang-cao-tich-hop-ai",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/bo-robot-giao-duc-lap-trinh-duoc-nang-cao-tich-hop-ai-erxi101.jpg"
+      ],
       "tags": [
         "Bộ thiết bị Robot giáo dục",
         "TT86",
@@ -351,7 +373,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "bo-robot-giao-duc-lap-trinh-duoc-co-ban",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/bo-robot-giao-duc-lap-trinh-duoc-co-ban-smart-car3101tn.jpg"
+      ],
       "tags": [
         "Bộ thiết bị Robot giáo dục",
         "TT86",
@@ -379,7 +403,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "vat-tu-vat-lieu-che-tao",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/vat-tu-vat-lieu-che-tao-ltl-vlct38.jpg"
+      ],
       "tags": [
         "TT86",
         "Bộ"
@@ -406,7 +432,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "sa-ban-thuc-hanh-bo-lap-ghep-ky-thuat-va-co-cau-chuyen-dong",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/sa-ban-thuc-hanh-bo-lap-ghep-ky-thuat-va-co-cau-chuyen-dong-ltlsbrbtthcs.jpg"
+      ],
       "tags": [
         "Bộ chi tiết cơ cấu và truyền động cơ khí",
         "TT86",
@@ -434,7 +462,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "bo-co-cau-va-truyen-dong-co-khi",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/bo-co-cau-va-truyen-dong-co-khi-serk01-ck.jpg"
+      ],
       "tags": [
         "Bộ chi tiết cơ cấu và truyền động cơ khí",
         "TT86",
@@ -489,7 +519,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "may-in-3d-giao-duc-fdm",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/may-in-3d-giao-duc-fdm-pf001-u.jpg"
+      ],
       "tags": [
         "TT86",
         "Máy"
@@ -516,7 +548,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "may-gia-cong-de-ban",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/may-gia-cong-de-ban-smart-bgv38.jpg"
+      ],
       "tags": [
         "TT86",
         "Chiếc"
@@ -571,7 +605,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "bo-dung-cu-gia-cong-co-khi",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/bo-dung-cu-gia-cong-co-khi-ohp0039.jpg"
+      ],
       "tags": [
         "Bộ dụng cụ gia công cơ khí cầm tay",
         "TT86",
@@ -599,7 +635,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "khoi-hoc-lieu-ban-cung-ban-mem",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/khoi-hoc-lieu-ban-cung-ban-mem-978-604-0-36557-6.jpg"
+      ],
       "tags": [
         "Các bộ kit khoa học theo chủ đề",
         "TT86",
@@ -627,7 +665,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-chat-tay-rua-lop-9",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-chat-tay-rua-lop-9-thcs20.jpg"
+      ],
       "tags": [
         "Các bộ kit khoa học theo chủ đề",
         "TT86",
@@ -655,7 +695,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-may-phat-dien-gio-lop-9",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-may-phat-dien-gio-lop-9-thcs19.jpg"
+      ],
       "tags": [
         "Các bộ kit khoa học theo chủ đề",
         "TT86",
@@ -683,7 +725,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-pha-che-va-thu-nghiem-chat-khu-trung-lop-9",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-pha-che-va-thu-nghiem-chat-khu-trung-lop-9-thcs18.jpg"
+      ],
       "tags": [
         "Các bộ kit khoa học theo chủ đề",
         "TT86",
@@ -711,7 +755,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-den-ngu-thong-minh-lop-9",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-den-ngu-thong-minh-lop-9-thcs17.jpg"
+      ],
       "tags": [
         "Các bộ kit khoa học theo chủ đề",
         "TT86",
@@ -739,7 +785,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-den-doi-mau-lop-9",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-den-doi-mau-lop-9-thcs16.jpg"
+      ],
       "tags": [
         "Các bộ kit khoa học theo chủ đề",
         "TT86",
@@ -767,7 +815,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-hanh-trinh-hoa-tan-va-ket-tinh-lop-8",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-hanh-trinh-hoa-tan-va-ket-tinh-lop-8-thcs15.jpg"
+      ],
       "tags": [
         "Các bộ kit khoa học theo chủ đề",
         "TT86",
@@ -795,7 +845,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-chat-chi-thi-tu-nhien-lop-8",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-chat-chi-thi-tu-nhien-lop-8-thcs14.jpg"
+      ],
       "tags": [
         "Các bộ kit khoa học theo chủ đề",
         "TT86",
@@ -823,7 +875,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-dong-co-nhiet-mini-lop-8",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-dong-co-nhiet-mini-lop-8-thcs13.jpg"
+      ],
       "tags": [
         "Các bộ kit khoa học theo chủ đề",
         "TT86",
@@ -851,7 +905,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-he-thong-chieu-sang-thong-minh-lop-8",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-he-thong-chieu-sang-thong-minh-lop-8-thcs12.jpg"
+      ],
       "tags": [
         "Các bộ kit khoa học theo chủ đề",
         "TT86",
@@ -879,7 +935,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-qua-trinh-chin-sinh-hoc-lop-8",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-qua-trinh-chin-sinh-hoc-lop-8-thcs11.jpg"
+      ],
       "tags": [
         "Các bộ kit khoa học theo chủ đề",
         "TT86",
@@ -907,7 +965,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-su-da-dang-cua-the-gioi-sinh-vat-duoi-kinh-hien-vi-lop-7",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-su-da-dang-cua-the-gioi-sinh-vat-duoi-kinh-hien-vi.jpg"
+      ],
       "tags": [
         "Các bộ kit khoa học theo chủ đề",
         "TT86",
@@ -935,7 +995,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-nha-kinh-thong-minh-lop-7",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-nha-kinh-thong-minh-lop-7-thcs09.jpg"
+      ],
       "tags": [
         "Các bộ kit khoa học theo chủ đề",
         "TT86",
@@ -963,7 +1025,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-nha-cach-am-lop-7",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-nha-cach-am-lop-7-thcs08.jpg"
+      ],
       "tags": [
         "Các bộ kit khoa học theo chủ đề",
         "TT86",
@@ -991,7 +1055,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-cuoc-chay-dua-sac-mau-lop-7",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-cuoc-chay-dua-sac-mau-lop-7-thcs07.jpg"
+      ],
       "tags": [
         "Các bộ kit khoa học theo chủ đề",
         "TT86",
@@ -1019,7 +1085,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-lo-say-nong-san-lop-7",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-lo-say-nong-san-lop-7-thcs06.jpg"
+      ],
       "tags": [
         "Các bộ kit khoa học theo chủ đề",
         "TT86",
@@ -1047,7 +1115,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-san-xuat-nuoc-sach-lop-6",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-san-xuat-nuoc-sach-lop-6-thcs05.jpg"
+      ],
       "tags": [
         "Các bộ kit khoa học theo chủ đề",
         "TT86",
@@ -1075,7 +1145,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-chat-tao-mau-tu-nhien-lop-6",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-chat-tao-mau-tu-nhien-lop-6-thcs04.jpg"
+      ],
       "tags": [
         "Các bộ kit khoa học theo chủ đề",
         "TT86",
@@ -1103,7 +1175,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-quat-dien-thong-minh-lop-6",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-quat-dien-thong-minh-lop-6-thcs03.jpg"
+      ],
       "tags": [
         "Các bộ kit khoa học theo chủ đề",
         "TT86",
@@ -1131,7 +1205,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "thiet-bi-dung-cu-vat-tu-tieu-hao-chu-anh-sang-va-la-phoi-xanh-lop-6",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/thiet-bi-dung-cu-vat-tu-tieu-hao-chu-anh-sang-va-la-phoi-xanh-lop-6-thcs02.jpg"
+      ],
       "tags": [
         "Các bộ kit khoa học theo chủ đề",
         "TT86",
@@ -1159,7 +1235,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-can-chinh-xac-lop-6",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-can-chinh-xac-lop-6-thcs01.jpg"
+      ],
       "tags": [
         "Các bộ kit khoa học theo chủ đề",
         "TT86",
@@ -1187,7 +1265,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "cap-chuyen-doi-bt-4mm",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/cap-chuyen-doi-bt-4mm-0520.jpg"
+      ],
       "tags": [
         "Bộ thiết bị đo lường đa năng dùng cảm biến",
         "TT86",
@@ -1215,7 +1295,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "mo-dun-cong-tac",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/mo-dun-cong-tac-063.jpg"
+      ],
       "tags": [
         "Bộ thiết bị đo lường đa năng dùng cảm biến",
         "TT86",
@@ -1243,7 +1325,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "cam-bien-do-nong-do-khi-co2",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/cam-bien-do-nong-do-khi-co2-bt25i.jpg"
+      ],
       "tags": [
         "Bộ thiết bị đo lường đa năng dùng cảm biến",
         "TT86",
@@ -1271,7 +1355,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "cam-bien-dong-dien",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/cam-bien-dong-dien-bt21i.jpg"
+      ],
       "tags": [
         "Bộ thiết bị đo lường đa năng dùng cảm biến",
         "TT86",
@@ -1299,7 +1385,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "cam-bien-khoang-cach",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/cam-bien-khoang-cach-bt55i.jpg"
+      ],
       "tags": [
         "Bộ thiết bị đo lường đa năng dùng cảm biến",
         "TT86",
@@ -1327,7 +1415,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "cam-bien-do-do-am",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/cam-bien-do-do-am-bt72i.jpg"
+      ],
       "tags": [
         "Bộ thiết bị đo lường đa năng dùng cảm biến",
         "TT86",
@@ -1355,7 +1445,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "cam-bien-do-cuong-do-am-thanh",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/cam-bien-do-cuong-do-am-thanh-bt80i.jpg"
+      ],
       "tags": [
         "Bộ thiết bị đo lường đa năng dùng cảm biến",
         "TT86",
@@ -1383,7 +1475,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "cam-bien-dien-the",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/cam-bien-dien-the-bt31i.jpg"
+      ],
       "tags": [
         "Bộ thiết bị đo lường đa năng dùng cảm biến",
         "TT86",
@@ -1411,7 +1505,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "cam-bien-anh-sang",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/cam-bien-anh-sang-bt50i.jpg"
+      ],
       "tags": [
         "Bộ thiết bị đo lường đa năng dùng cảm biến",
         "TT86",
@@ -1439,7 +1535,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "cam-bien-do-do-duc",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/cam-bien-do-do-duc-bt88i.jpg"
+      ],
       "tags": [
         "Bộ thiết bị đo lường đa năng dùng cảm biến",
         "TT86",
@@ -1467,7 +1565,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "cap-ket-noi",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/cap-ket-noi-btsc-1.jpg"
+      ],
       "tags": [
         "Bộ thiết bị đo lường đa năng dùng cảm biến",
         "TT86",
@@ -1495,7 +1595,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "cam-bien-luc",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/cam-bien-luc-bt42i.jpg"
+      ],
       "tags": [
         "Bộ thiết bị đo lường đa năng dùng cảm biến",
         "TT86",
@@ -1523,7 +1625,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "cam-bien-mau",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/cam-bien-mau-bt29i.jpg"
+      ],
       "tags": [
         "Bộ thiết bị đo lường đa năng dùng cảm biến",
         "TT86",
@@ -1551,7 +1655,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "dien-cuc-ph",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/dien-cuc-ph-031.jpg"
+      ],
       "tags": [
         "Bộ thiết bị đo lường đa năng dùng cảm biến",
         "TT86",
@@ -1579,7 +1685,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "cam-bien-do-do-ph",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/cam-bien-do-do-ph-bt61i.jpg"
+      ],
       "tags": [
         "Bộ thiết bị đo lường đa năng dùng cảm biến",
         "TT86",
@@ -1607,7 +1715,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "cam-bien-do-nhiet-do",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/cam-bien-do-nhiet-do-bt05i.jpg"
+      ],
       "tags": [
         "Bộ thiết bị đo lường đa năng dùng cảm biến",
         "TT86",
@@ -1635,7 +1745,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "wilab",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/wilab-002.jpg"
+      ],
       "tags": [
         "Bộ thiết bị đo lường đa năng dùng cảm biến",
         "TT86",
@@ -1663,7 +1775,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "coachlab-ii-bo-dieu-khien-thu-nhan-tin-hieu-so",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/coachlab-ii-bo-dieu-khien-thu-nhan-tin-hieu-so-006p.jpg"
+      ],
       "tags": [
         "Bộ thiết bị đo lường đa năng dùng cảm biến",
         "TT86",
@@ -1691,7 +1805,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "bo-thiet-bi-kham-pha-nang-luong-dien-tu",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/bo-thiet-bi-kham-pha-nang-luong-dien-tu-ltl-nl-t38.jpg"
+      ],
       "tags": [
         "TT86",
         "Bộ"
@@ -1718,7 +1834,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "bo-thi-nghiem-quang-hinh-hoc",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/bo-thi-nghiem-quang-hinh-hoc-ltl-qhh38.jpg"
+      ],
       "tags": [
         "TT86",
         "Bộ"
@@ -1745,7 +1863,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "bo-thi-nghiem-lap-rap-mach-dien",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/bo-thi-nghiem-lap-rap-mach-dien-ltl-lrm-38.jpg"
+      ],
       "tags": [
         "TT86",
         "Bộ"
@@ -1772,7 +1892,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "bo-thi-nghiem-nhiet",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/bo-thi-nghiem-nhiet-ltl-tnn38.jpg"
+      ],
       "tags": [
         "TT86",
         "Bộ"
@@ -1799,7 +1921,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "bo-thi-nghiem-luc-va-tac-dung-cua-luc",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/bo-thi-nghiem-luc-va-tac-dung-cua-luc-ltl-tdl38.jpg"
+      ],
       "tags": [
         "TT86",
         "Bộ"
@@ -1826,7 +1950,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "bo-thi-nghiem-chuyen-dong-thang",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/bo-thi-nghiem-chuyen-dong-thang-ltl-c-t38.jpg"
+      ],
       "tags": [
         "TT86",
         "Bộ"
@@ -1853,7 +1979,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "kinh-hien-vi-quang-hoc-va-bo-lam-tieu-ban",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/kinh-hien-vi-quang-hoc-va-bo-lam-tieu-ban-microscope-tb-edu-7717-2.jpg"
+      ],
       "tags": [
         "TT86",
         "Bộ"
@@ -1880,7 +2008,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "bien-ap-nguon-va-day-noi",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/bien-ap-nguon-va-day-noi-ltl-pws524.jpg"
+      ],
       "tags": [
         "TT86",
         "Bộ"
@@ -1907,7 +2037,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "bo-thu-nhan-du-lieu-va-cac-cam-bien",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/bo-thu-nhan-du-lieu-va-cac-cam-bien-showroom-datalogger.jpg"
+      ],
       "tags": [
         "TT86",
         "Bộ"
@@ -1934,7 +2066,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "bo-dung-cu-do",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/bo-dung-cu-do-dc-stem38.jpg"
+      ],
       "tags": [
         "TT86",
         "Bộ"
@@ -1961,7 +2095,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "mo-hinh-stem-quan-trac-moi-truong",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/mo-hinh-stem-quan-trac-moi-truong-ltl-enmo38.jpg"
+      ],
       "tags": [
         "Bộ mô hình ứng dụng IoT và hệ thống thông minh",
         "TT86",
@@ -1989,7 +2125,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "mo-hinh-stem-nong-nghiep-thong-minh",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/mo-hinh-stem-nong-nghiep-thong-minh-ltl-agri38.jpg"
+      ],
       "tags": [
         "Bộ mô hình ứng dụng IoT và hệ thống thông minh",
         "TT86",
@@ -2017,7 +2155,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "mo-hinh-stem-dieu-khien-nha-thong-minh",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/mo-hinh-stem-dieu-khien-nha-thong-minh-ltl-home38.jpg"
+      ],
       "tags": [
         "Bộ mô hình ứng dụng IoT và hệ thống thông minh",
         "TT86",
@@ -2045,7 +2185,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "bo-trai-nghiem-tri-tue-nhan-tao-ai-truc-quan",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/bo-trai-nghiem-tri-tue-nhan-tao-ai-truc-quan-alphamini2.jpg"
+      ],
       "tags": [
         "TT86",
         "Bộ"
@@ -2072,7 +2214,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "bo-cong-nghe-so-va-cam-bien-truc-quan",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/bo-cong-nghe-so-va-cam-bien-truc-quan-ltl-cncb37.jpg"
+      ],
       "tags": [
         "TT86",
         "Bộ"
@@ -2099,7 +2243,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "bo-sa-ban-thu-nghiem-va-giao-luu-robot",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/bo-sa-ban-thu-nghiem-va-giao-luu-robot-ltlsbrbt.jpg"
+      ],
       "tags": [
         "Bộ robot giáo dục lập trình",
         "TT86",
@@ -2127,7 +2273,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "bo-robot-kham-pha-va-tuong-tac-truc-quan",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/bo-robot-kham-pha-va-tuong-tac-truc-quan-erkh101.jpg"
+      ],
       "tags": [
         "Bộ robot giáo dục lập trình",
         "TT86",
@@ -2155,7 +2303,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "bo-robot-giao-duc-lap-trinh-co-ban",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/bo-robot-giao-duc-lap-trinh-co-ban-erkg101.jpg"
+      ],
       "tags": [
         "Bộ robot giáo dục lập trình",
         "TT86",
@@ -2237,7 +2387,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "may-in-3d-giao-duc",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/may-in-3d-giao-duc-pf002-a.jpg"
+      ],
       "tags": [
         "TT86",
         "Chiếc"
@@ -2264,7 +2416,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "bo-vat-lieu-va-cau-kien-che-tao",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/bo-vat-lieu-va-cau-kien-che-tao-ohpe007.jpg"
+      ],
       "tags": [
         "TT86",
         "Bộ"
@@ -2291,7 +2445,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "bo-dung-cu-che-tao",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/bo-dung-cu-che-tao-ohpe006.jpg"
+      ],
       "tags": [
         "TT86",
         "Bộ"
@@ -2318,7 +2474,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "bo-lap-ghep-ky-thuat-va-co-cau-chuyen-dong",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/bo-lap-ghep-ky-thuat-va-co-cau-chuyen-dong-serk01-ck.jpg"
+      ],
       "tags": [
         "TT86",
         "Bộ"
@@ -2345,7 +2503,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "bo-thi-nghiem-chu-de-mach-dien-co-ban",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/bo-thi-nghiem-chu-de-mach-dien-co-ban-ohpe004.jpg"
+      ],
       "tags": [
         "Tài liệu triển khai",
         "TT86",
@@ -2373,7 +2533,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "sach-hoat-dong-giao-duc-stem-5",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/sach-hoat-dong-giao-duc-stem-5-978-604-0-31528-1.jpg"
+      ],
       "tags": [
         "Tài liệu triển khai",
         "TT86",
@@ -2401,7 +2563,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "sach-hoat-dong-giao-duc-stem-4",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/sach-hoat-dong-giao-duc-stem-4-978-604-0-31513-7.jpg"
+      ],
       "tags": [
         "Tài liệu triển khai",
         "TT86",
@@ -2429,7 +2593,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "sach-hoat-dong-giao-duc-stem-3",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/sach-hoat-dong-giao-duc-stem-3-978-604-0-41904-0.jpg"
+      ],
       "tags": [
         "Tài liệu triển khai",
         "TT86",
@@ -2457,7 +2623,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "sach-hoat-dong-giao-duc-stem-2",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/sach-hoat-dong-giao-duc-stem-2-978-604-0-31493-2.jpg"
+      ],
       "tags": [
         "Tài liệu triển khai",
         "TT86",
@@ -2485,7 +2653,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "sach-hoat-dong-giao-duc-stem-1",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/sach-hoat-dong-giao-duc-stem-1-978-604-0-41896-8.jpg"
+      ],
       "tags": [
         "Tài liệu triển khai",
         "TT86",
@@ -2513,7 +2683,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "cap-ket-noi",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/cap-ket-noi-btsc-1.jpg"
+      ],
       "tags": [
         "Cảm biến theo Bộ học liệu – kit thực hành khoa học theo chủ đề mạch điện",
         "TT86",
@@ -2541,7 +2713,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "cam-bien-do-do-duc",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/cam-bien-do-do-duc-bt88i.jpg"
+      ],
       "tags": [
         "Cảm biến theo Bộ học liệu – kit thực hành khoa học theo chủ đề mạch điện",
         "TT86",
@@ -2569,7 +2743,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "cam-bien-do-cuong-do-am-thanh",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/cam-bien-do-cuong-do-am-thanh-bt80i.jpg"
+      ],
       "tags": [
         "Cảm biến theo Bộ học liệu – kit thực hành khoa học theo chủ đề mạch điện",
         "TT86",
@@ -2597,7 +2773,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "dien-cuc-ph",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/dien-cuc-ph-031.jpg"
+      ],
       "tags": [
         "Cảm biến theo Bộ học liệu – kit thực hành khoa học theo chủ đề mạch điện",
         "TT86",
@@ -2625,7 +2803,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "cam-bien-do-do-ph",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/cam-bien-do-do-ph-bt61i.jpg"
+      ],
       "tags": [
         "Cảm biến theo Bộ học liệu – kit thực hành khoa học theo chủ đề mạch điện",
         "TT86",
@@ -2653,7 +2833,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "cam-bien-dien-the",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/cam-bien-dien-the-bt31i.jpg"
+      ],
       "tags": [
         "Cảm biến theo Bộ học liệu – kit thực hành khoa học theo chủ đề mạch điện",
         "TT86",
@@ -2681,7 +2863,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "cam-bien-do-ap-suat-khi",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/cam-bien-do-ap-suat-khi-bt66i.jpg"
+      ],
       "tags": [
         "Cảm biến theo Bộ học liệu – kit thực hành khoa học theo chủ đề mạch điện",
         "TT86",
@@ -2709,7 +2893,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "cam-bien-anh-sang",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/cam-bien-anh-sang-bt50i.jpg"
+      ],
       "tags": [
         "Cảm biến theo Bộ học liệu – kit thực hành khoa học theo chủ đề mạch điện",
         "TT86",
@@ -2737,7 +2923,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "cam-bien-do-nhiet-do",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/cam-bien-do-nhiet-do-bt05i.jpg"
+      ],
       "tags": [
         "Cảm biến theo Bộ học liệu – kit thực hành khoa học theo chủ đề mạch điện",
         "TT86",
@@ -2765,7 +2953,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "wilab-bo-chuyen-doi-tin-hieu-so",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/wilab-bo-chuyen-doi-tin-hieu-so-002.jpg"
+      ],
       "tags": [
         "Cảm biến theo Bộ học liệu – kit thực hành khoa học theo chủ đề mạch điện",
         "TT86",
@@ -2793,7 +2983,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "coachlab-ii-bo-dieu-khien-thu-nhan-tin-hieu-so",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/coachlab-ii-bo-dieu-khien-thu-nhan-tin-hieu-so-006p.jpg"
+      ],
       "tags": [
         "Cảm biến theo Bộ học liệu – kit thực hành khoa học theo chủ đề mạch điện",
         "TT86",
@@ -2821,7 +3013,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-em-dieu-khien-va-tham-gia-giao-thong-lop-5",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-em-dieu-khien-va-tham-gia-giao-thong-lop-5-th20.jpg"
+      ],
       "tags": [
         "Bộ học liệu – kit thực hành khoa học theo chủ đề bài học",
         "TT86",
@@ -2849,7 +3043,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-loc-nuoc-sach-lop-5",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-loc-nuoc-sach-lop-5-th19.jpg"
+      ],
       "tags": [
         "Bộ học liệu – kit thực hành khoa học theo chủ đề bài học",
         "TT86",
@@ -2877,7 +3073,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-ngoi-nha-dien-mat-troi-lop-5",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-ngoi-nha-dien-mat-troi-lop-5-th18.jpg"
+      ],
       "tags": [
         "Bộ học liệu – kit thực hành khoa học theo chủ đề bài học",
         "TT86",
@@ -2905,7 +3103,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-keo-tinh-the-lop-5",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-keo-tinh-the-lop-5-th17.jpg"
+      ],
       "tags": [
         "Bộ học liệu – kit thực hành khoa học theo chủ đề bài học",
         "TT86",
@@ -2933,7 +3133,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-chuong-nuoi-thong-minh-lop-4",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-chuong-nuoi-thong-minh-lop-4-th16.jpg"
+      ],
       "tags": [
         "Bộ học liệu – kit thực hành khoa học theo chủ đề bài học",
         "TT86",
@@ -2961,7 +3163,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-may-phat-dien-gio-lop-4",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-may-phat-dien-gio-lop-4-th15.jpg"
+      ],
       "tags": [
         "Bộ học liệu – kit thực hành khoa học theo chủ đề bài học",
         "TT86",
@@ -2989,7 +3193,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-nha-mat-lop-4",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-nha-mat-lop-4-th14.jpg"
+      ],
       "tags": [
         "Bộ học liệu – kit thực hành khoa học theo chủ đề bài học",
         "TT86",
@@ -3017,7 +3223,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-nha-cach-am-lop-4",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-nha-cach-am-lop-4-th13.jpg"
+      ],
       "tags": [
         "Bộ học liệu – kit thực hành khoa học theo chủ đề bài học",
         "TT86",
@@ -3045,7 +3253,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-chuyen-dong-cua-trai-dat-lop-3",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-chuyen-dong-cua-trai-dat-lop-3-th12.jpg"
+      ],
       "tags": [
         "Bộ học liệu – kit thực hành khoa học theo chủ đề bài học",
         "TT86",
@@ -3073,7 +3283,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-he-thong-chua-chay-tu-dong-lop-3",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-he-thong-chua-chay-tu-dong-lop-3-th11.jpg"
+      ],
       "tags": [
         "Bộ học liệu – kit thực hành khoa học theo chủ đề bài học",
         "TT86",
@@ -3101,7 +3313,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-kem-danh-rang-lop-3",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-kem-danh-rang-lop-3-th10.jpg"
+      ],
       "tags": [
         "Bộ học liệu – kit thực hành khoa học theo chủ đề bài học",
         "TT86",
@@ -3129,7 +3343,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-he-ho-hap-lop-3",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-he-ho-hap-lop-3-th09.jpg"
+      ],
       "tags": [
         "Bộ học liệu – kit thực hành khoa học theo chủ đề bài học",
         "TT86",
@@ -3157,7 +3373,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-xe-chay-bang-day-chun-lop-2",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-xe-chay-bang-day-chun-lop-2-th08.jpg"
+      ],
       "tags": [
         "Bộ học liệu – kit thực hành khoa học theo chủ đề bài học",
         "TT86",
@@ -3185,7 +3403,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-tim-hieu-ve-am-thanh-lop-2",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-tim-hieu-ve-am-thanh-lop-2-th07.jpg"
+      ],
       "tags": [
         "Bộ học liệu – kit thực hành khoa học theo chủ đề bài học",
         "TT86",
@@ -3213,7 +3433,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-tim-hieu-ve-nhiet-do-lop-2",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-tim-hieu-ve-nhiet-do-lop-2-th06.jpg"
+      ],
       "tags": [
         "Bộ học liệu – kit thực hành khoa học theo chủ đề bài học",
         "TT86",
@@ -3241,7 +3463,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-tim-hieu-ve-anh-sang-lop-2",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-tim-hieu-ve-anh-sang-lop-2-th05.jpg"
+      ],
       "tags": [
         "Bộ học liệu – kit thực hành khoa học theo chủ đề bài học",
         "TT86",
@@ -3269,7 +3493,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-chuyen-dong-bang-phan-luc-lop-1",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-chuyen-dong-bang-phan-luc-lop-1-th04.jpg"
+      ],
       "tags": [
         "Bộ học liệu – kit thực hành khoa học theo chủ đề bài học",
         "TT86",
@@ -3297,7 +3523,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-tim-hieu-ve-am-thanh-lop-1",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-tim-hieu-ve-am-thanh-lop-1-th03.jpg"
+      ],
       "tags": [
         "Bộ học liệu – kit thực hành khoa học theo chủ đề bài học",
         "TT86",
@@ -3325,7 +3553,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-tim-hieu-ve-nhiet-do-lop-1",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-tim-hieu-ve-nhiet-do-lop-1-th02.jpg"
+      ],
       "tags": [
         "Bộ học liệu – kit thực hành khoa học theo chủ đề bài học",
         "TT86",
@@ -3353,7 +3583,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-tim-hieu-ve-anh-sang-lop-1",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/thiet-bi-dung-cu-vat-tu-tieu-hao-chu-de-tim-hieu-ve-anh-sang-lop-1-th01.jpg"
+      ],
       "tags": [
         "Bộ học liệu – kit thực hành khoa học theo chủ đề bài học",
         "TT86",
@@ -3381,7 +3613,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "bo-kham-pha-nang-luong-va-bien-doi-nang-luong",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/bo-kham-pha-nang-luong-va-bien-doi-nang-luong-ltl-nlb-37.jpg"
+      ],
       "tags": [
         "TT86",
         "Bộ"
@@ -3408,7 +3642,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "bo-thi-nghiem-am-thanh-va-am-sac",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/bo-thi-nghiem-am-thanh-va-am-sac-ltl-atas37.jpg"
+      ],
       "tags": [
         "TT86",
         "Bộ"
@@ -3435,7 +3671,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "bo-thi-nghiem-ve-anh-sang",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/bo-thi-nghiem-ve-anh-sang-ltl-tnas37.jpg"
+      ],
       "tags": [
         "TT86",
         "Bộ"
@@ -3462,7 +3700,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "kinh-hien-vi-quang-hoc-va-bo-lam-tieu-ban",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/kinh-hien-vi-quang-hoc-va-bo-lam-tieu-ban-microscope-tb-edu-7717-2.jpg"
+      ],
       "tags": [
         "TT86",
         "Bộ"
@@ -3489,7 +3729,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "bo-dung-cu-do-luong-co-ban",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/bo-dung-cu-do-luong-co-ban-lcb-stem37.jpg"
+      ],
       "tags": [
         "TT86",
         "Bộ"
@@ -3516,7 +3758,9 @@
       "createdAt": "2026-11-30",
       "sku": "",
       "slug": "nguon-dien",
-      "images": [],
+      "images": [
+        "https://raw.githubusercontent.com/LearntoLeap/Shop/main/images/stem/nguon-dien-ltl-pws524.jpg"
+      ],
       "tags": [
         "TT86",
         "Bộ"
